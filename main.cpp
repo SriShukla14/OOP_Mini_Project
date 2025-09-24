@@ -36,7 +36,8 @@ int main() {                                      // main function
   product p3;
   p3.name = "C";
   p3.cost = 600;
-
-  bill(p1.cost + p2.cost + p3.cost, 3);
+  
+  bill();
+  bill(p1.cost + p2.cost + p3.cost);
   return 0;
 }
