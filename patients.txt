@@ -1,0 +1,20 @@
+InPatient
+INHS1001
+Rajesh
+23
+Tuberculosis
+101
+21
+OutPatient
+OUTHS1001
+Jasman
+19
+Common Cold
+21/11/2025
+InPatient
+INHS1003
+Gurjas
+19
+AIDS
+103
+69
