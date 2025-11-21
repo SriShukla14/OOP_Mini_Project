@@ -1,42 +1,55 @@
 #include <iostream>
 using namespace std;
+class bankAccount {
+private:
+  int accountNumber;
+  int password;
+  int balance = 0;
 
-class product {                                  // class for products
 public:
-  string name;
-  int cost;
-
-  void display() {
-    cout << "name: " << name << "\t cost; " << cost << endl;
+  bankAccount(int x, int y) {
+    accountNumber = x;
+    password = y;
+  }
+  int initialBalance() {
+    cout << "Enter the initial balance: ";
+    cin >> balance;
+    return 0;
+  }
+  bool check(int acc, int pass) {
+    if (acc == accountNumber && pass == password) {
+      return true;
+    } else {
+      return false;
+      cout << "Invalid Account Number or Password" << endl;
+    }}
+  };
+class choise : public bankAccount {
+public:
+  int choose() {
+    cout << "1. withdraw \n2. deposit \n3. check balance \n4. loan \n5. exit" << endl;
+    int choice;
+    cout << "Enter your choice: ";
+    cin >> choice;
+    switch(choice) {
+      case 1 :
+          if(balance <= 500) {
+            cout << "Insufficient balance"
+          }
+          }
+    return 0;
   }
 };
-int bill(int x, int n) {                                // function to calculate discount
-  if (x > 1000) {
-    cout << "you have bought "<< n << "products" << endl;
-    
-    cout << "you have 100Rs discount" << endl;
+  int main() {
+    int x, y;
+    cout << "Enter the Account Number: ";
+    cin >> x;
+    cout << "Enter the Password: ";
+    cin >> y;
+    bankAccount b1(123456, 1234);
+    if (b1.check(x, y)) {
+      cout << "your ballance is: " << endl;
+    }
+
+    return 0;
   }
-  else {
-    cout << "there is no discount" << endl;
-  }
-  return 0;
-}
-
-int main() {                                      // main function
-  cout << "welcome to the shop" << endl;
-
-  product p1;
-  p1.name = "A";
-  p1.cost = 500;
-
-  product p2;
-  p2.name = "B";
-  p2.cost = 500;
-
-  product p3;
-  p3.name = "C";
-  p3.cost = 600;
-  
-  bill(p1.cost + p2.cost + p3.cost , 3);
-  return 0;
-}

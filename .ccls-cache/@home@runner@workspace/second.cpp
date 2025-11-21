@@ -1,22 +1,18 @@
 #include <iostream>
-#include <string>
 using namespace std;
 
-class Student {
+class Base {
 public:
-    string name;
-    int age;
-
-    void display() {
-        cout << "Name: " << name << ", Age: " << age << endl;
-    }
-
+Base(){ cout << "Base constructor\n" ;}
+~Base(){ cout << "Base destructor\n" ;}
 };
 
+class Derived : public Base {
+public:
+Derived(){ cout << "Derived constructor\n" ;}
+~Derived(){ cout << "Derived destructor\n" ;}
+};
 int main() {
-    Student s1;
-    s1.name = "teriaki";
-    s1.age = 12;
-    s1.display();
+    Derived d;
     return 0;
 }
